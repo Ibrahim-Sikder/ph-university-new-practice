@@ -4,9 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "build": "tsc",
+    "build": "node init && tsc",
     "prod": "node dist/server.js",
-    "dev": "npx ts-node-dev --respawn --transpile-only src/server.ts",
+    "dev": "node init && npx ts-node-dev --respawn --transpile-only src/server.ts",
     "lint:fix": "npm run lint --fix",
     "": "npx prettier --write src",
     "prettier": "prettier --ignore-path .gitignore --write \"./src**/*.+(js|ts|json)\"",
